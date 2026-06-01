@@ -1,0 +1,8 @@
+# Excluir metadatos
+__MACOSX/
+._*
+.DS_Store
+.github/
+
+# Dokerfiles
+.dockerignore
